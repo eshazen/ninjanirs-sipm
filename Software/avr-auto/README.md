@@ -19,7 +19,7 @@ Stand-alone bias voltage software.
 LED code:
 
 * On for 1s on power-up
-* Off while waiting for start pulse
+* Off while waiting for start pulse _Currently disabled, powers-on automatically_
 * Short blink at 1Hz during normal operation (bias on)
 * Error blink at 2Hz
     * 2 flashes - voltage or current out of range on initialization at 33V
